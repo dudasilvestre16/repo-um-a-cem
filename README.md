@@ -1,5 +1,5 @@
 # repo-um-a-cem
 
-# da onde tiramos tal coisa
+# Lista 02 Exercícios Java
 
--atividade tal de lugar tal
+- questão 2
